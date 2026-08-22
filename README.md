@@ -89,3 +89,4 @@ It is more important that you are able to contribute.
 
 For more information, see the [CONTRIBUTING](https://github.com/user/poll/blob/master/CONTRIBUTING.md) file.
 
+<!-- Helix Ops addressed issue: Revert "catalog: add GetKubecontroller interface" -->
